@@ -1,0 +1,73 @@
+# AI & Technology
+https://www.theverge.com/ai-artificial-intelligence
+https://www.technologyreview.com/
+https://stratechery.com/
+https://openai.com/blog/
+https://www.anthropic.com/news
+https://huggingface.co/blog
+
+# Business & Finance  
+https://www.bloomberg.com/technology
+https://techcrunch.com/
+https://www.wsj.com/tech
+https://fortune.com/section/tech/
+https://www.ft.com/technology
+https://www.lennyrachitsky.com/
+
+# Developer Tools
+https://github.blog/
+https://stackoverflow.blog/
+https://dev.to/
+https://hackernoon.com/
+https://css-tricks.com/
+https://www.smashingmagazine.com/
+https://read.developing.dev/
+https://hybridhacker.substack.com/
+https://levelupcoding.substack.com/
+
+# Data Science & Analytics
+https://towardsdatascience.com/
+https://www.kdnuggets.com/
+https://www.datasciencecentral.com/
+https://www.analyticsvidhya.com/blog/
+https://seattledataguy.substack.com/
+https://dataengineer.io/
+
+# Cybersecurity
+https://krebsonsecurity.com/
+https://www.darkreading.com/
+https://thehackernews.com/
+https://www.bleepingcomputer.com/
+
+# Cloud & DevOps
+https://aws.amazon.com/blogs/
+https://cloud.google.com/blog
+https://azure.microsoft.com/en-us/blog/
+https://www.hashicorp.com/blog
+https://bytebytego.com/
+https://blog.quastor.org/
+
+# Engineering Management
+https://refactoring.fm/
+https://lethain.com/newsletter/
+https://leadershipintech.com/
+https://juraj.blog/
+https://newsletter.pragmaticengineer.com/about
+https://softwareleadweekly.com/
+https://newsletter.betterstack.com/
+https://levelup.patkua.com/
+https://www.amazingcto.com/cto-newsletter/
+https://cto.academy/newsletters/
+https://thectoclub.com/
+https://moderncto.io/newsletter/
+https://newsletter.eng-leadership.com/
+
+# Programming Languages
+https://javascriptweekly.com/
+https://frontendfoc.us/
+https://rubyweekly.com/
+https://nodeweekly.com/
+https://golangweekly.com/
+https://react.statuscode.com/
+https://serverless.email/
+https://postgresweekly.com/

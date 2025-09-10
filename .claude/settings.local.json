@@ -1,0 +1,24 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:betterstack.com)",
+      "WebSearch",
+      "WebFetch(domain:refactoring.fm)",
+      "WebFetch(domain:lethain.com)",
+      "WebFetch(domain:leadershipintech.com)",
+      "WebFetch(domain:newsletter.pragmaticengineer.com)",
+      "WebFetch(domain:softwareleadweekly.com)",
+      "WebFetch(domain:levelup.patkua.com)",
+      "WebFetch(domain:www.amazingcto.com)",
+      "WebFetch(domain:newsletter.eng-leadership.com)",
+      "Bash(dir \"C:\\DATA\\DEV\\PROJETS\\newsletter\\output\\newsletters\\engineering-management\")",
+      "Bash(dir:*)",
+      "WebFetch(domain:www.amigafrance.com)",
+      "WebFetch(domain:www.amigaimpact.org)",
+      "WebFetch(domain:forums.atariage.com)",
+      "WebFetch(domain:www.gamopat-forum.com)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

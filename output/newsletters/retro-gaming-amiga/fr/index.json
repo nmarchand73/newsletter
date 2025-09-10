@@ -1,0 +1,83 @@
+{
+  "category_index": {
+    "category": "retro-gaming-amiga",
+    "language": "fr",
+    "language_name": "Français",
+    "created": "2025-09-10T14:30:00Z",
+    "last_updated": "2025-09-10T14:30:00Z",
+    "total_issues": 1
+  },
+  "newsletter_series": {
+    "name": "Amiga Passion",
+    "description": "Newsletter bimensuelle dédiée au rétro gaming Amiga en français",
+    "frequency": "bimensuel",
+    "target_audience": "Passionnés d'Amiga francophones",
+    "first_issue": 15,
+    "latest_issue": 15
+  },
+  "publications": [
+    {
+      "issue_number": 15,
+      "publication_date": "2025-09-10",
+      "title": "Amiga Passion - Newsletter #15",
+      "subtitle": "Quand le Workbench était le plus beau bureau du monde...",
+      "filename": "2025-09-10_retro-gaming-amiga-newsletter_fr.md",
+      "metadata_file": "2025-09-10_retro-gaming-amiga-newsletter_fr_meta.json",
+      "word_count": 1116,
+      "reading_time": 5,
+      "key_topics": [
+        "Castlevania AGA",
+        "WinUAE 6.0.0",
+        "émulation Amiga",
+        "scène homebrew française",
+        "AmiGameJam 2024"
+      ],
+      "featured_content": [
+        "Castlevania AGA par Dante",
+        "WinUAE 6.0.0 - Nouvelle version majeure",
+        "Guide configuration WinUAE",
+        "µAlchimie 2025 - Événement communautaire",
+        "AmiGameJam 2024 - Résultats"
+      ]
+    }
+  ],
+  "content_themes": {
+    "recurring_sections": [
+      "L'Actu du Mois",
+      "Technique & Tutos", 
+      "Communauté",
+      "Découvertes",
+      "Rendez-vous"
+    ],
+    "main_topics": [
+      "actualités Amiga",
+      "émulation",
+      "homebrew development",
+      "événements communautaires",
+      "nostalgie gaming",
+      "configurations techniques"
+    ]
+  },
+  "french_localization": {
+    "cultural_references": [
+      "Club Dorothée",
+      "FNAC Micro",
+      "magazines Tilt et Joystick",
+      "Delphine Software",
+      "Adeline Software"
+    ],
+    "community_focus": [
+      "Amiga France (2277 membres)",
+      "µAlchimie - événement parisien",
+      "Retro Game Alpes",
+      "scène homebrew française"
+    ],
+    "linguistic_style": "conversationnel, nostalgique, technique"
+  },
+  "archive_info": {
+    "directory_structure": "output/newsletters/retro-gaming-amiga/fr/",
+    "naming_convention": "YYYY-MM-DD_retro-gaming-amiga-newsletter_fr.md",
+    "metadata_convention": "YYYY-MM-DD_retro-gaming-amiga-newsletter_fr_meta.json",
+    "backup_policy": "monthly archive creation"
+  }
+}

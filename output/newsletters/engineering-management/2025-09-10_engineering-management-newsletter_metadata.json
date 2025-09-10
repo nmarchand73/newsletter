@@ -1,0 +1,116 @@
+{
+  "publication": {
+    "timestamp": "2025-09-10T00:00:00Z",
+    "date": "2025-09-10",
+    "category": "engineering-management",
+    "issue_number": 47,
+    "title": "The Engineering Leader's Weekly - Issue #47",
+    "subtitle": "The AI Productivity Paradox: Why Your Team Isn't Faster (And What To Do About It)",
+    "status": "published"
+  },
+  "content": {
+    "word_count": 1847,
+    "estimated_reading_time": "6 minutes",
+    "sections": [
+      {
+        "title": "Trend Spotlight: The AI Productivity Paradox",
+        "type": "main_content",
+        "word_count": 712,
+        "key_points": [
+          "90% of engineering teams have adopted AI tools, yet 60% report zero productivity gains",
+          "Four hidden productivity killers in AI adoption",
+          "3-Phase AI Integration Framework"
+        ]
+      },
+      {
+        "title": "Management Tactics: The Hybrid Productivity Playbook",
+        "type": "main_content", 
+        "word_count": 487,
+        "key_points": [
+          "3-Question Framework for team activities",
+          "Weekly rhythm framework for hybrid teams",
+          "Intentional work environment matching"
+        ]
+      },
+      {
+        "title": "Team Dynamics: Burnout Recognition Beyond the Obvious",
+        "type": "main_content",
+        "word_count": 465,
+        "key_points": [
+          "Silent and sophisticated burnout signs",
+          "3-Question early warning system",
+          "48-Hour reset protocol"
+        ]
+      },
+      {
+        "title": "Resource Roundup",
+        "type": "resources",
+        "word_count": 89,
+        "resource_count": 4
+      },
+      {
+        "title": "Community Question",
+        "type": "engagement",
+        "word_count": 94
+      }
+    ]
+  },
+  "target_audience": {
+    "primary": "Engineering managers and team leads",
+    "secondary": "Senior developers transitioning to leadership",
+    "experience_level": "Intermediate to advanced",
+    "team_size": "5-50 engineers"
+  },
+  "key_topics": [
+    "AI productivity",
+    "Hybrid work management",
+    "Burnout recognition",
+    "Team leadership",
+    "Development process optimization",
+    "Code review practices",
+    "Team dynamics"
+  ],
+  "actionable_items": [
+    "Conduct AI audit of team practices",
+    "Implement 3-Question framework for hybrid work",
+    "Deploy early burnout warning system",
+    "Establish AI code review standards",
+    "Create weekly team rhythm framework"
+  ],
+  "links": [
+    {
+      "title": "The AI Code Review Checklist",
+      "author": "Will Larson",
+      "url": "https://staffeng.com/ai-review-guide",
+      "type": "external_resource"
+    },
+    {
+      "title": "Hybrid Work Scheduling Template",
+      "url": "https://notion.so/hybrid-scheduling",
+      "type": "tool"
+    },
+    {
+      "title": "Burnout Recovery Toolkit",
+      "author": "Charity Majors",
+      "url": "https://charity.wtf/burnout-toolkit",
+      "type": "external_resource"
+    },
+    {
+      "title": "Engineering Manager's AI Prompt Library",
+      "url": "https://github.com/engineering-management/ai-prompts",
+      "type": "community_resource"
+    }
+  ],
+  "engagement_metrics": {
+    "forward_encouragement": true,
+    "community_question": true,
+    "next_issue_preview": true,
+    "call_to_action": "Forward to other engineering leaders"
+  },
+  "file_info": {
+    "filename": "2025-09-10_engineering-management-newsletter.md",
+    "format": "markdown",
+    "encoding": "utf-8",
+    "size_kb": 7.4
+  }
+}

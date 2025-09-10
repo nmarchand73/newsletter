@@ -1,0 +1,143 @@
+{
+  "publication": {
+    "timestamp": "2025-09-10T14:30:00Z",
+    "date": "2025-09-10",
+    "time": "14:30:00",
+    "timezone": "UTC",
+    "local_date": "2025-09-10",
+    "local_time": "16:30:00",
+    "local_timezone": "CEST"
+  },
+  "content": {
+    "category": "retro-gaming-amiga",
+    "subcategory": "newsletter",
+    "language": "fr",
+    "language_name": "French",
+    "title": "Amiga Passion - Newsletter #15",
+    "subtitle": "Quand le Workbench était le plus beau bureau du monde...",
+    "issue_number": 15,
+    "publication_frequency": "bimensuel",
+    "word_count": 1116,
+    "reading_time_minutes": 5,
+    "sections": 7,
+    "target_audience": "francophone"
+  },
+  "structure": {
+    "sections": [
+      {
+        "title": "Introduction",
+        "type": "introduction",
+        "description": "Accueil et présentation du numéro"
+      },
+      {
+        "title": "L'Actu du Mois",
+        "type": "news",
+        "description": "Actualités principales : Castlevania AGA et WinUAE 6.0"
+      },
+      {
+        "title": "Technique & Tutos",
+        "type": "tutorial",
+        "description": "Guide de configuration WinUAE 6.0.0"
+      },
+      {
+        "title": "Communauté",
+        "type": "community",
+        "description": "Événements et rendez-vous communautaires"
+      },
+      {
+        "title": "Découvertes",
+        "type": "discovery",
+        "description": "AmiGameJam 2024 et productions homebrew"
+      },
+      {
+        "title": "Rendez-vous",
+        "type": "calendar",
+        "description": "Calendrier des prochains événements"
+      },
+      {
+        "title": "Contact",
+        "type": "contact",
+        "description": "Informations de contact et engagement"
+      }
+    ]
+  },
+  "key_topics": [
+    "Castlevania AGA",
+    "WinUAE 6.0.0",
+    "émulation Amiga",
+    "scène homebrew française",
+    "AmiGameJam 2024",
+    "µAlchimie 2025",
+    "Retro Game Alpes",
+    "configuration technique",
+    "communauté Amiga France",
+    "développement homebrew",
+    "nostalgie gaming"
+  ],
+  "featured_content": [
+    {
+      "type": "software_release",
+      "title": "Castlevania AGA par Dante",
+      "description": "Version AGA optimisée du classique Konami"
+    },
+    {
+      "type": "emulator_update", 
+      "title": "WinUAE 6.0.0",
+      "description": "Nouvelle version majeure de l'émulateur Amiga"
+    },
+    {
+      "type": "community_event",
+      "title": "µAlchimie 2025",
+      "description": "Événement technique Amiga à Paris"
+    },
+    {
+      "type": "gaming_competition",
+      "title": "AmiGameJam 2024",
+      "description": "Concours de développement de jeux Amiga"
+    }
+  ],
+  "generation": {
+    "agent_type": "newsletter_publisher",
+    "agent_version": "2025.09",
+    "creation_timestamp": "2025-09-10T14:30:00Z",
+    "content_analysis": {
+      "tone": "nostalgique et passionné",
+      "style": "conversationnel et technique",
+      "expertise_level": "intermédiaire à avancé",
+      "cultural_references": ["Club Dorothée", "FNAC Micro", "magazines Tilt et Joystick"]
+    }
+  },
+  "files": {
+    "newsletter": "2025-09-10_retro-gaming-amiga-newsletter_fr.md",
+    "metadata": "2025-09-10_retro-gaming-amiga-newsletter_fr_meta.json",
+    "directory": "output/newsletters/retro-gaming-amiga/fr/"
+  },
+  "technical_details": {
+    "platform": "win32",
+    "encoding": "UTF-8",
+    "markdown_version": "standard",
+    "file_size_kb": "~8.2",
+    "line_count": 147
+  },
+  "analytics": {
+    "community_stats": {
+      "amiga_france_members": 2277,
+      "target_readership": "passionnés Amiga francophones",
+      "engagement_level": "haute"
+    },
+    "content_metrics": {
+      "technical_content_percentage": 35,
+      "news_content_percentage": 30,
+      "community_content_percentage": 20,
+      "nostalgia_content_percentage": 15
+    }
+  },
+  "localization": {
+    "primary_language": "fr",
+    "regional_focus": "France",
+    "cultural_adaptation": true,
+    "local_references": true,
+    "currency": "EUR",
+    "date_format": "DD/MM/YYYY"
+  }
+}
