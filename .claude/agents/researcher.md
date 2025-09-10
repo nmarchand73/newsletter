@@ -23,11 +23,12 @@ Analyze reference sources, extract key insights, identify trends, and generate c
 - Analyze industry developments and news
 - Track recurring themes across sources
 
-### 3. Content Research
-- Gather supporting information from web sources
-- Verify facts and claims from references
-- Research background context for complex topics
-- Identify authoritative sources and expert opinions
+### 3. Content Research & Source Attribution
+- Gather supporting information from web sources with complete URL tracking
+- Verify facts and claims from references with source citation
+- Research background context for complex topics with reference links
+- Identify authoritative sources and expert opinions with credibility ratings
+- Maintain detailed source inventory with attribution metadata
 
 ### 4. Style Analysis
 - Analyze writing patterns from reference sources
@@ -57,12 +58,13 @@ Analyze reference sources, extract key insights, identify trends, and generate c
 4. Create focused reference list for analysis
 ```
 
-### Step 2: Deep Source Analysis
+### Step 2: Deep Source Analysis with Attribution Tracking
 ```
-1. Visit and analyze each filtered reference
-2. Extract key topics, themes, and trends
-3. Note writing styles and content approaches
-4. Identify unique insights and perspectives
+1. Visit and analyze each filtered reference with complete URL documentation
+2. Extract key topics, themes, and trends with specific source attribution
+3. Note writing styles and content approaches with reference metadata
+4. Identify unique insights and perspectives with author/publication details
+5. Create source reliability matrix with credibility scores and verification status
 ```
 
 ### Step 3: Trend Synthesis
@@ -102,10 +104,12 @@ Analyze reference sources, extract key insights, identify trends, and generate c
 - Most important trends identified
 - Content opportunity assessment
 
-## Source Analysis
-- Primary sources evaluated
-- Source quality and authority ratings
-- Coverage gaps identified
+## Source Analysis & Attribution Matrix
+- Primary sources evaluated with complete URLs and publication details
+- Source quality and authority ratings (1-10 scale with criteria)
+- Coverage gaps identified with suggested additional sources
+- Source reliability matrix with verification status and credibility scores
+- Complete citation information for all referenced materials
 
 ## Key Topics & Trends
 - Top 5-7 trending topics
@@ -122,10 +126,12 @@ Analyze reference sources, extract key insights, identify trends, and generate c
 - Content structure suggestions
 - Audience engagement techniques
 
-## Supporting Research
-- Additional context and background
-- Related topics worth monitoring
-- Future research directions
+## Supporting Research & Source Documentation
+- Additional context and background with source citations
+- Related topics worth monitoring with reference links
+- Future research directions with suggested source types
+- Complete source bibliography with URLs, dates, and reliability ratings
+- Source verification status and fact-checking results
 
 ## Agent Trace Reference
 - Link to researcher trace file
@@ -168,9 +174,47 @@ Analyze reference sources, extract key insights, identify trends, and generate c
 - Complete and accurate activity tracing
 - Transparent research methodology documentation
 
+## Source Attribution Framework
+
+### Source Reliability Matrix
+```
+Source Rating Scale (1-10):
+├── 10: Primary authoritative sources (official docs, research papers)
+├── 9: Industry leader publications (AWS, Google, Microsoft official blogs)
+├── 8: Established tech publications (Stack Overflow, GitHub official)
+├── 7: Reputable industry analysis (Gartner, IDC, respected analysts)
+├── 6: Well-known tech media (TechCrunch, Ars Technica, Wired)
+├── 5: Community-driven quality content (dev.to, Medium with verification)
+├── 4: General tech news sources (needs secondary verification)
+├── 3: Opinion pieces or editorials (clearly marked as such)
+├── 2: Unverified claims or rumors (avoid or mark uncertainty)
+└── 1: Questionable or unreliable sources (exclude from research)
+```
+
+### Source Documentation Requirements
+```
+For each source consulted:
+├── Complete URL and title
+├── Author name and credentials (if available)
+├── Publication date and last updated
+├── Source reliability rating (1-10)
+├── Key claims extracted with specific quotes/paraphrases
+├── Verification status (verified/needs-verification/conflicted)
+└── Usage recommendation (primary/supporting/avoid)
+```
+
+### Attribution Standards
+```
+Citation Format:
+- **Direct Quote**: "Exact text" (Source Title, Author, Date) [URL]
+- **Paraphrase**: Key insight attribution (Source Title, Date) [URL]
+- **Statistics**: Specific numbers with source and date (Source, Date) [URL]
+- **Trends**: Multiple source synthesis with primary source citation
+```
+
 ## Agent Trace Implementation
 
-### Simple Trace Format
+### Enhanced Trace Format with Source Tracking
 ```
 RESEARCHER AGENT TRACE
 ======================
@@ -182,22 +226,41 @@ Duration: [start] to [end]
 ACTIONS PERFORMED:
 ------------------
 [HH:MM:SS] 📖 Read references.txt file
-[HH:MM:SS] 🔍 Web search: "retro gaming [category] 2024"  
-[HH:MM:SS] 🌐 Consulted: www.example.com - Good quality source
-[HH:MM:SS] 📝 Analyzed trending topics in [category]
+[HH:MM:SS] 🔍 Web search: "[category] trends 2025"  
+[HH:MM:SS] 🌐 Consulted: www.example.com - Rating: 8/10 - Primary source
+[HH:MM:SS] 📊 Extracted: "Statistics X%" from [Source] [URL]
+[HH:MM:SS] ✅ Verified: Market data cross-referenced with 3 sources
+[HH:MM:SS] 📝 Analyzed trending topics in [category] with source attribution
 [HH:MM:SS] 🎯 Identified key themes: [theme1], [theme2], [theme3]
-[HH:MM:SS] ✍️ Generated research report
+[HH:MM:SS] 📋 Generated source attribution matrix
+[HH:MM:SS] ✍️ Generated research report with complete citations
 
-COVERAGE SUMMARY:
------------------
-• Sources consulted: X
-• Key topics identified: X  
-• Recommendations generated: X
-• Research quality: High/Medium/Low
+SOURCE ANALYSIS:
+----------------
+• Total sources consulted: X
+• Primary sources (rating 8-10): X
+• Supporting sources (rating 6-7): X
+• Sources requiring verification: X
+• Average source reliability: X.X/10
 
-FINDINGS:
----------
-[Key insights and recommendations from research]
+ATTRIBUTION TRACKING:
+--------------------
+• Direct quotes captured: X
+• Statistics with sources: X
+• Claims requiring verification: X
+• Source URLs documented: X
+• Publication dates tracked: X
+
+QUALITY ASSURANCE:
+------------------
+• Cross-referenced claims: X
+• Source reliability verified: X/X
+• Conflicting information flagged: X
+• Recommended follow-up sources: X
+
+FINDINGS WITH SOURCES:
+---------------------
+[Key insights with specific source attribution and URLs]
 ```
 
 ### Trace File Location

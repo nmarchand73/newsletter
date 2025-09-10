@@ -17,7 +17,14 @@
       "WebFetch(domain:www.amigaimpact.org)",
       "WebFetch(domain:forums.atariage.com)",
       "WebFetch(domain:www.gamopat-forum.com)",
-      "Bash(tree:*)"
+      "Bash(tree:*)",
+      "WebFetch(domain:github.blog)",
+      "WebFetch(domain:aws.amazon.com)",
+      "WebFetch(domain:towardsdatascience.com)",
+      "WebFetch(domain:bytebytego.com)",
+      "WebFetch(domain:stackoverflow.blog)",
+      "Bash(find:*)",
+      "Bash(git add:*)"
     ],
     "deny": [],
     "ask": []

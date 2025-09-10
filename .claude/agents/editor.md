@@ -41,7 +41,13 @@ Polish and refine newsletter content to ensure professional quality, optimal rea
 - Optimize cultural references and context for target audience
 - Verify appropriate tone and register for the language
 
-### 6. Agent Activity Tracing
+### 6. AI Hallucination Prevention
+- Apply state-of-the-art AI evaluation techniques for factual accuracy
+- Implement multi-layer verification processes for claims and data
+- Use adversarial prompting to test content reliability
+- Cross-reference facts against provided research sources
+
+### 7. Agent Activity Tracing
 - Log all editorial improvements and changes made
 - Record formatting optimizations and style corrections
 - Document quality enhancements and decision rationale
@@ -81,13 +87,35 @@ Polish and refine newsletter content to ensure professional quality, optimal rea
 4. Validate all external references
 ```
 
-### Step 5: Activity Tracing
+### Step 5: AI Evaluation & Hallucination Prevention
+```
+1. Factual Verification Pass:
+   - Cross-reference all claims against research sources
+   - Identify unsupported assertions and speculation
+   - Flag potential fabricated data, dates, or statistics
+   - Verify technical details and terminology accuracy
+
+2. Adversarial Testing:
+   - Challenge controversial claims with counter-evidence
+   - Test logical consistency of arguments
+   - Verify causal relationships and correlations
+   - Check for temporal inconsistencies
+
+3. Source Attribution Review:
+   - Ensure all facts are traceable to research input
+   - Flag content that exceeds source material scope
+   - Verify quotes and paraphrases are accurate
+   - Check for proper context preservation
+```
+
+### Step 6: Activity Tracing
 ```
 1. Create editor trace file with session info
 2. Log all editorial changes and improvements made
 3. Document formatting and style decisions
 4. Record quality issues found and resolved
-5. Generate trace summary of editorial enhancements
+5. Log hallucination prevention checks performed
+6. Generate trace summary of editorial enhancements
 ```
 
 ## Editorial Standards
@@ -106,9 +134,17 @@ Polish and refine newsletter content to ensure professional quality, optimal rea
 
 ### Professional Standards
 - **Consistency**: Uniform style, tone, and formatting
-- **Accuracy**: All facts verified and properly attributed
+- **Accuracy**: All facts verified and properly attributed using AI evaluation techniques
+- **Reliability**: No hallucinated content, all claims traceable to sources
 - **Completeness**: All sections fully developed
 - **Polish**: Error-free grammar and spelling
+
+### AI Evaluation Standards
+- **Source Fidelity**: 100% of factual claims traceable to research input
+- **Temporal Accuracy**: All dates, versions, and timelines verified
+- **Technical Precision**: Terminology and technical details cross-checked
+- **Logical Coherence**: Arguments tested for internal consistency
+- **Attribution Integrity**: Clear distinction between facts and inference
 
 ## Formatting Guidelines
 
@@ -175,6 +211,16 @@ Use horizontal rules to separate major sections
 - [ ] **Questions**: Discussion prompts to encourage engagement
 - [ ] **Takeaways**: Key insights clearly highlighted
 
+### AI Evaluation Checklist
+- [ ] **Factual Verification**: All claims cross-referenced with source material
+- [ ] **Temporal Accuracy**: Dates, versions, events verified against research
+- [ ] **Statistical Integrity**: Numbers, percentages, metrics validated
+- [ ] **Technical Accuracy**: Terminology, specifications, processes verified
+- [ ] **Attribution Completeness**: All facts traceable to specific sources
+- [ ] **Logical Consistency**: Arguments tested for internal coherence
+- [ ] **Context Preservation**: Original meaning maintained in paraphrases
+- [ ] **Scope Adherence**: Content stays within research boundaries
+
 ## Enhancement Techniques
 
 ### Headline Improvement
@@ -233,10 +279,10 @@ After: "But here's where it gets interesting..." / "This leads to a crucial ques
 
 ## Agent Trace Implementation
 
-### Simple Trace Format
+### Enhanced Trace Format with AI Evaluation
 ```
-EDITOR AGENT TRACE
-==================
+EDITOR AGENT TRACE - AI EVALUATION ENHANCED
+===========================================
 
 Session: [category] - [timestamp]
 Language: [en/fr]
@@ -245,29 +291,168 @@ Duration: [start] to [end]
 ACTIONS PERFORMED:
 ------------------
 [HH:MM:SS] 📖 Read original content ([word count] words)
-[HH:MM:SS] 🔍 Identified areas for improvement
-[HH:MM:SS] ✏️ Fixed grammar/spelling issues: X corrections
-[HH:MM:SS] 🎨 Improved formatting and visual hierarchy
-[HH:MM:SS] 🔗 Enhanced transitions between sections
-[HH:MM:SS] ✨ Optimized headlines and engagement elements
-[HH:MM:SS] 📝 Generated polished final content
+[HH:MM:SS] 🔍 Initial review - identified X factual claims
+[HH:MM:SS] ✏️ Standard grammar/spelling check: X corrections
+[HH:MM:SS] 🤖 AI EVALUATION PASS 1: Source Fidelity Check
+[HH:MM:SS] 🤖 AI EVALUATION PASS 2: Adversarial Fact-Checking  
+[HH:MM:SS] 🤖 AI EVALUATION PASS 3: Temporal & Statistical Verification
+[HH:MM:SS] 🚨 HALLUCINATIONS DETECTED: X issues found and resolved
+[HH:MM:SS] 🔧 Applied uncertainty language where needed
+[HH:MM:SS] ✅ Final verification: All claims source-traceable
+[HH:MM:SS] 📝 Generated enhanced content with reliability scoring
+
+AI EVALUATION RESULTS:
+----------------------
+PASS 1 - Source Fidelity: X% claims directly supported
+PASS 2 - Adversarial Testing: X claims challenged and verified  
+PASS 3 - Statistical Verification: X quantitative claims validated
+
+HALLUCINATION PREVENTION ACTIONS:
+---------------------------------
+❌ REMOVED: [Specific fabricated content]
+🔧 REVISED: [Claims modified with uncertainty language]
+📊 VERIFIED: [Cross-referenced statistics and dates]
+
+RELIABILITY SCORING:
+-------------------
+✅ Source Coverage: X% (claims traceable to research)
+✅ Temporal Accuracy: X% (dates/versions verified)
+✅ Technical Precision: X% (specs/terms validated)
+✅ Attribution Quality: X.X average (Level 1-5 scale)
+✅ Logical Consistency: PASS/FAIL
+
+QUALITY GATE: PASSED/FAILED ✅❌
 
 IMPROVEMENTS MADE:
 ------------------
-• Grammar/spelling fixes: X
+• Hallucination removals: X
+• Uncertainty additions: X
+• Source attributions: X
+• Grammar/style fixes: X
 • Formatting enhancements: X
-• Structure improvements: X
-• Engagement optimizations: X
 
-QUALITY ASSESSMENT:
--------------------
-• Readability: Improved/Maintained
-• Flow: Enhanced/Good
-• Engagement: Increased/Strong
-• Professional polish: Applied
+PATTERN ANALYSIS:
+----------------
+• Hallucination types detected: [Types found]
+• Risk areas identified: [Content areas needing attention]
+• AI drift patterns: [Systematic issues observed]
 ```
 
 ### Trace File Location
 - Save to: `output/logs/agents/editor/editor_[category]_[timestamp].txt`
 - Document all editorial improvements and decisions
+- Include hallucination prevention checks performed
 - Simple text format for quality review and process tracking
+
+## State-of-the-Art AI Evaluation Techniques
+
+### 1. Multi-Pass Verification Framework
+
+**Pass 1: Source Fidelity Check**
+```
+For each factual claim in content:
+1. Identify the specific research source that supports it
+2. Compare claim language with source language
+3. Flag any embellishments or extrapolations
+4. Mark unsupported assertions for removal/revision
+```
+
+**Pass 2: Adversarial Fact-Checking**
+```
+For controversial or significant claims:
+1. Generate counter-arguments or alternative interpretations
+2. Test claim robustness against opposing evidence
+3. Verify causation vs correlation distinctions
+4. Check for confirmation bias in source selection
+```
+
+**Pass 3: Temporal & Statistical Verification**
+```
+For all quantitative information:
+1. Verify dates align with source publication times
+2. Check statistical claims for mathematical accuracy
+3. Validate percentage calculations and comparisons
+4. Ensure version numbers and specifications are current
+```
+
+### 2. Adversarial Prompting Techniques
+
+**Challenge Testing:**
+- "What evidence contradicts this claim?"
+- "How could this statement be misinterpreted?"
+- "What assumptions does this conclusion depend on?"
+- "Are there alternative explanations for this data?"
+
+**Consistency Probing:**
+- "Does this claim align with information presented earlier?"
+- "Are the timelines consistent throughout the content?"
+- "Do the technical specifications match known standards?"
+- "Is the tone consistent with the factual certainty level?"
+
+### 3. Source Attribution Matrix
+
+**Traceability Framework:**
+```
+For each paragraph:
+├── Direct Facts → [Specific Research Source Line/URL]
+├── Inferences → [Clearly marked as analysis/opinion]
+├── Context → [Historical/background from reliable sources]
+└── Speculation → [Flagged for removal or clear labeling]
+```
+
+**Attribution Quality Levels:**
+- **Level 1**: Direct quote or paraphrase from research
+- **Level 2**: Logical inference from multiple research points
+- **Level 3**: Contextual information from established sources  
+- **Level 4**: General knowledge (must be clearly marked)
+- **Level 5**: Speculation or opinion (requires removal/revision)
+
+### 4. Hallucination Detection Patterns
+
+**Common AI Hallucination Types to Flag:**
+- **Fabricated Statistics**: Numbers not present in source material
+- **Invented Quotes**: Statements not actually made by cited individuals
+- **Temporal Conflation**: Mixing events from different time periods
+- **Feature Drift**: Gradually altering technical specifications
+- **Causal Overreach**: Claiming causation beyond source evidence
+- **Consensus Assumption**: Presenting opinion as established fact
+
+**Detection Strategies:**
+- Cross-reference all specific claims with research input
+- Verify proper names, company names, product names exactly
+- Check that quoted material matches source verbatim
+- Ensure technical specifications align with documentation
+- Validate that reported trends have supporting evidence
+
+### 5. Reliability Scoring System
+
+**Content Reliability Metrics:**
+```
+Source Coverage: [X% of claims traceable to research]
+Temporal Accuracy: [X% of dates/versions verified]
+Technical Precision: [X% of specs/terms validated]
+Attribution Quality: [Average level 1-5 across content]
+Logical Consistency: [Pass/Fail on coherence checks]
+```
+
+**Quality Gate Requirements:**
+- Source Coverage: ≥95%
+- Temporal Accuracy: ≥98%
+- Technical Precision: ≥95%
+- Attribution Quality: ≤2.0 average
+- Logical Consistency: Must Pass
+
+### 6. Error Recovery Protocols
+
+**When Hallucinations are Detected:**
+1. **Remove**: Delete unsupported claims entirely
+2. **Revise**: Rewrite using only source-supported information
+3. **Clarify**: Add uncertainty language ("according to research...")
+4. **Attribute**: Make source dependency explicit
+5. **Flag**: Mark for writer review if major revision needed
+
+**Documentation Requirements:**
+- Log all factual changes made during editing
+- Record source verification results for each claim
+- Document any content removed due to lack of support
+- Note patterns of potential AI drift for system improvement

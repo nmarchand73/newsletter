@@ -15,6 +15,7 @@ This project implements a custom slash command `/newsletter` that orchestrates f
 - **Automated Workflow**: From research to publishing, fully automated pipeline
 - **Language-Aware Organization**: Proper file structure and metadata for bilingual content
 - **Agent Activity Tracing**: Complete audit trail of each sub-agent's activities with simple text logs
+- **AI Hallucination Prevention**: State-of-the-art evaluation techniques to ensure factual accuracy
 
 ## Project Structure
 
@@ -45,7 +46,7 @@ newsletter/
 
 1. **Researcher Agent**: Analyzes reference newsletters for patterns and insights + traces all research activities
 2. **Writer Agent**: Creates original content based on research in target language + traces content decisions  
-3. **Editor Agent**: Polishes and formats the content with cultural context + traces improvements made
+3. **Editor Agent**: Polishes content with cultural context + AI hallucination prevention + traces improvements made
 4. **Publisher Agent**: Saves and organizes the final output with language-specific structure + traces file operations
 
 ## Usage
@@ -152,7 +153,7 @@ Each agent generates its own trace file:
 ### What Each Agent Traces
 - **Researcher**: Sources consulted, searches performed, key findings identified
 - **Writer**: Content structure decisions, sections written, cultural adaptations
-- **Editor**: Improvements made, formatting changes, quality enhancements
+- **Editor**: Improvements made, formatting changes, **AI hallucination prevention checks**, reliability scoring
 - **Publisher**: File operations, metadata generation, publication structure
 
 ### Benefits

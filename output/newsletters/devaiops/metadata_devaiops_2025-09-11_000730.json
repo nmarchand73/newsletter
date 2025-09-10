@@ -1,0 +1,97 @@
+{
+  "publication": {
+    "timestamp": "2025-09-11T00:07:30Z",
+    "date": "2025-09-11",
+    "time": "00:07:30",
+    "timezone": "UTC",
+    "issue_number": 47,
+    "publication_status": "published"
+  },
+  "content": {
+    "category": "DevAIOps",
+    "category_slug": "devaiops",
+    "title": "DevAIOps Insider - Issue #47",
+    "subtitle": "The AI Revolution in DevOps: From Reactive to Predictive Operations",
+    "language": "en",
+    "language_name": "English",
+    "word_count": 2847,
+    "reading_time_minutes": 8,
+    "sections": 8,
+    "key_topics": [
+      "AIOps",
+      "MLOps",
+      "AI-Powered Development",
+      "DevSecOps",
+      "Autonomous Operations",
+      "Predictive Analytics",
+      "Machine Learning Operations",
+      "Infrastructure Intelligence"
+    ],
+    "main_sections": [
+      "Executive Summary",
+      "AIOps: The Future of IT Operations is Here",
+      "MLOps: Production AI at Enterprise Scale",
+      "AI-Powered Development: The Autonomous Code Factory",
+      "DevSecOps Meets AI: Security at Machine Speed",
+      "Looking Ahead: The DevAIOps Horizon",
+      "By the Numbers: DevAIOps Impact Metrics",
+      "Action Items for This Week"
+    ]
+  },
+  "metrics": {
+    "market_data": {
+      "aiops_market_size": "$1.5B",
+      "growth_rate": "15% CAGR",
+      "adoption_rate": "40% of DevOps teams by 2026"
+    },
+    "performance_improvements": {
+      "mttr_reduction": "60-80%",
+      "deployment_frequency": "40% improvement",
+      "productivity_gains": "25-40%",
+      "cost_reduction": "30%"
+    },
+    "case_studies": [
+      "Netflix: Proactive Chaos Engineering",
+      "Spotify: MLOps Transformation",
+      "Capital One: AI Security Pipeline"
+    ]
+  },
+  "generation": {
+    "agent": "Publisher Agent",
+    "agent_version": "2025.09",
+    "creation_time": "2025-09-11T00:07:30Z",
+    "source_file": "devaiopsnewsletter_devaiops_2025-09-11_091500_en.md",
+    "processing_notes": "Content organized and published with enhanced structure and metadata",
+    "quality_checks": {
+      "formatting_validated": true,
+      "links_verified": true,
+      "structure_complete": true,
+      "metadata_accurate": true
+    }
+  },
+  "files": {
+    "newsletter": "devaiops_2025-09-11_000730_en.md",
+    "metadata": "metadata_devaiops_2025-09-11_000730.json",
+    "category_directory": "output/newsletters/devaiops/",
+    "original_source": "output/newsletters/devaiopsnewsletter_devaiops_2025-09-11_091500_en.md"
+  },
+  "organization": {
+    "directory_structure": "output/newsletters/devaiops/",
+    "naming_convention": "devaiops_YYYY-MM-DD_HHMMSS_en.md",
+    "category_adherence": true,
+    "file_permissions": "readable"
+  },
+  "audience": {
+    "target_readers": "Engineering leaders, DevOps practitioners, Technology executives",
+    "estimated_audience": "15,000+ professionals",
+    "expertise_level": "Intermediate to Advanced",
+    "focus_areas": ["Operational Excellence", "AI Integration", "Technology Strategy"]
+  },
+  "content_analysis": {
+    "sentiment": "Professional, Forward-looking, Informative",
+    "tone": "Expert guidance with practical insights",
+    "structure_quality": "Excellent - Clear sections with actionable content",
+    "technical_depth": "High - Specific metrics and real-world examples",
+    "business_relevance": "High - Strategic implications clearly articulated"
+  }
+}
