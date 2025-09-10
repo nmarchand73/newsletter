@@ -41,6 +41,12 @@ Handle the final publication phase of newsletter creation, including file format
 - Apply proper language codes and cultural conventions
 - Ensure bilingual file tracking and indexing
 
+### 6. Agent Activity Tracing
+- Log all publication activities and file operations
+- Record metadata generation and organization decisions
+- Document file naming and structure choices
+- Generate trace file showing publication process flow
+
 ## Publishing Process
 
 ### Step 1: Pre-Publication Setup
@@ -73,6 +79,15 @@ Handle the final publication phase of newsletter creation, including file format
 2. Test file accessibility and readability
 3. Generate publication confirmation
 4. Provide next steps or delivery information
+```
+
+### Step 5: Activity Tracing
+```
+1. Create publisher trace file with session info
+2. Log all file operations and metadata generation
+3. Document publication structure and organization
+4. Record any issues encountered and resolved
+5. Generate trace summary of publication process
 ```
 
 ## File Naming Convention
@@ -289,3 +304,45 @@ mkdir -p "output/archive/$(date '+%Y/%m')"
 - **Clarity**: Clear publication confirmation and file locations
 - **Documentation**: Comprehensive metadata for tracking
 - **Maintenance**: Organized structure for long-term management
+
+## Agent Trace Implementation
+
+### Simple Trace Format
+```
+PUBLISHER AGENT TRACE
+=====================
+
+Session: [category] - [timestamp]
+Language: [en/fr]
+Duration: [start] to [end]
+
+ACTIONS PERFORMED:
+------------------
+[HH:MM:SS] 📂 Created directory structure: [path]
+[HH:MM:SS] 📄 Generated timestamped filename: [filename]
+[HH:MM:SS] 💾 Saved newsletter file ([file size] KB)
+[HH:MM:SS] 📊 Generated metadata file with [language] specifics
+[HH:MM:SS] 📋 Updated publication index and logs
+[HH:MM:SS] ✅ Verified file integrity and accessibility
+
+FILE OPERATIONS:
+----------------
+• Newsletter saved: [path/filename]
+• Metadata created: [metadata_filename]
+• Directory structure: [structure_created]
+• Index updated: Yes/No
+
+PUBLICATION SUMMARY:
+--------------------
+• Total files created: X
+• Newsletter size: X KB
+• Word count: X words
+• Reading time: X minutes
+• Language: [en/fr]
+• Publication status: Success/Failed
+```
+
+### Trace File Location
+- Save to: `output/logs/agents/publisher/publisher_[category]_[timestamp].txt`
+- Document all file operations and publication decisions
+- Simple text format for publication audit and verification

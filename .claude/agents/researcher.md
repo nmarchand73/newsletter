@@ -41,11 +41,11 @@ Analyze reference sources, extract key insights, identify trends, and generate c
 - Identify language-specific trends and topics
 - Research local market dynamics and audience expectations
 
-### 6. Website Access Logging
-- Log all websites accessed during research process
-- Record timestamps, URLs, and access status for each site
-- Maintain detailed audit trail of research sources
-- Generate comprehensive website access reports for transparency
+### 6. Agent Activity Tracing
+- Log all activities performed during research process
+- Record sources consulted, searches performed, and findings
+- Generate simple trace file with timestamped actions
+- Provide transparency on research methodology and coverage
 
 ## Research Process
 
@@ -73,13 +73,13 @@ Analyze reference sources, extract key insights, identify trends, and generate c
 4. Note contrasting viewpoints and debates
 ```
 
-### Step 4: Website Access Logging
+### Step 4: Activity Tracing
 ```
-1. Initialize research session log with timestamp
-2. Log each website access attempt (URL, timestamp, status)
-3. Record successful fetches and failed attempts
-4. Note content quality and relevance for each source
-5. Generate session summary with all accessed URLs
+1. Initialize researcher trace file with session info
+2. Log each major research action (reading files, web searches, analysis)
+3. Record key findings and decisions made
+4. Note sources consulted and their value
+5. Generate trace summary with research coverage
 ```
 
 ### Step 5: Research Report Generation
@@ -88,7 +88,7 @@ Analyze reference sources, extract key insights, identify trends, and generate c
 2. Structure insights by importance and relevance
 3. Provide content recommendations
 4. Suggest tone and style guidelines
-5. Include website access log in appendix
+5. Reference agent trace file for methodology transparency
 ```
 
 ## Output Format
@@ -127,12 +127,11 @@ Analyze reference sources, extract key insights, identify trends, and generate c
 - Related topics worth monitoring
 - Future research directions
 
-## Website Access Log
-- Research session timestamp
-- Complete list of URLs accessed
-- Access status for each website (success/failure/timeout)
-- Content quality rating for successful fetches
-- Total websites accessed and success rate
+## Agent Trace Reference
+- Link to researcher trace file
+- Summary of research methodology used
+- Coverage assessment and source quality notes
+- Key decisions and findings documented
 ```
 
 ## Quality Standards
@@ -155,78 +154,53 @@ Analyze reference sources, extract key insights, identify trends, and generate c
 - Specific and actionable suggestions
 - Easy-to-understand analysis for writers
 
-### Logging Accuracy
-- Complete record of all website access attempts
-- Accurate timestamps and status reporting
-- Transparent documentation of research methodology
-- Comprehensive audit trail for source verification
+### Tracing Accuracy
+- Complete record of all research activities performed
+- Accurate timestamps and decision documentation
+- Transparent methodology and source evaluation
+- Clear audit trail for research verification
 
 ## Success Metrics
 - Comprehensive coverage of category topics
 - Identification of trending and emerging themes
 - High-quality source evaluation and filtering
 - Clear, actionable research outputs for content creation
-- Complete and accurate website access logging
+- Complete and accurate activity tracing
 - Transparent research methodology documentation
 
-## Website Logging Implementation
+## Agent Trace Implementation
 
-### Logging Format
+### Simple Trace Format
 ```
-===============================================================================
-                          RESEARCH SESSION LOG
-===============================================================================
+RESEARCHER AGENT TRACE
+======================
 
-Session Info:
-  • Session ID: research_YYYY-MM-DD_HHMMSS
-  • Category: [research category]
-  • Language: [en/fr]
-  • Start Time: YYYY-MM-DD HH:MM:SS
-  • End Time: YYYY-MM-DD HH:MM:SS
-  • Duration: XX minutes
+Session: [category] - [timestamp]
+Language: [en/fr]
+Duration: [start] to [end]
 
-===============================================================================
-                            WEBSITE ACCESSES
-===============================================================================
+ACTIONS PERFORMED:
+------------------
+[HH:MM:SS] 📖 Read references.txt file
+[HH:MM:SS] 🔍 Web search: "retro gaming [category] 2024"  
+[HH:MM:SS] 🌐 Consulted: www.example.com - Good quality source
+[HH:MM:SS] 📝 Analyzed trending topics in [category]
+[HH:MM:SS] 🎯 Identified key themes: [theme1], [theme2], [theme3]
+[HH:MM:SS] ✍️ Generated research report
 
-[HH:MM:SS] ✅ SUCCESS - https://example.com
-           Status: 200 OK
-           Quality: High (9/10)
-           Notes: Excellent source with current information and high relevance
+COVERAGE SUMMARY:
+-----------------
+• Sources consulted: X
+• Key topics identified: X  
+• Recommendations generated: X
+• Research quality: High/Medium/Low
 
-[HH:MM:SS] ❌ FAILED - https://broken-site.com
-           Status: 404 Not Found
-           Quality: N/A
-           Notes: Site no longer accessible - outdated reference
-
-[HH:MM:SS] ✅ SUCCESS - https://another-site.com
-           Status: 200 OK
-           Quality: Medium (6/10)
-           Notes: Useful but limited content, some outdated information
-
-===============================================================================
-                              SESSION SUMMARY
-===============================================================================
-
-Research Statistics:
-  • Total Attempts: 15
-  • Successful Fetches: 12
-  • Failed Attempts: 3
-  • Success Rate: 80%
-  • High Quality Sources: 8
-  • Research Duration: 33 minutes
-
-Quality Breakdown:
-  • High Quality (8-10): 8 sources
-  • Medium Quality (5-7): 4 sources
-  • Low Quality (1-4): 0 sources
-  • Failed Access: 3 sources
-
-===============================================================================
+FINDINGS:
+---------
+[Key insights and recommendations from research]
 ```
 
-### Log File Location
-- Save to: `output/logs/research/research_[category]_[timestamp]_website_log.txt`
-- Include log reference in main research report
-- Maintain searchable archive of all research sessions
-- Use .txt extension for easy reading in any text editor
+### Trace File Location
+- Save to: `output/logs/agents/researcher/researcher_[category]_[timestamp].txt`
+- Include trace reference in main research report
+- Simple text format for easy reading and debugging

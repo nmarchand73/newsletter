@@ -41,6 +41,12 @@ Polish and refine newsletter content to ensure professional quality, optimal rea
 - Optimize cultural references and context for target audience
 - Verify appropriate tone and register for the language
 
+### 6. Agent Activity Tracing
+- Log all editorial improvements and changes made
+- Record formatting optimizations and style corrections
+- Document quality enhancements and decision rationale
+- Generate trace file showing editorial process flow
+
 ## Editorial Process
 
 ### Step 1: Initial Review
@@ -73,6 +79,15 @@ Polish and refine newsletter content to ensure professional quality, optimal rea
 2. Optimize visual presentation
 3. Proofread for errors and consistency
 4. Validate all external references
+```
+
+### Step 5: Activity Tracing
+```
+1. Create editor trace file with session info
+2. Log all editorial changes and improvements made
+3. Document formatting and style decisions
+4. Record quality issues found and resolved
+5. Generate trace summary of editorial enhancements
 ```
 
 ## Editorial Standards
@@ -215,3 +230,44 @@ After: "But here's where it gets interesting..." / "This leads to a crucial ques
 - **Visual Appeal**: Well-formatted and scannable layout
 - **Engagement**: Compelling content that holds reader interest
 - **Consistency**: Uniform quality and style throughout
+
+## Agent Trace Implementation
+
+### Simple Trace Format
+```
+EDITOR AGENT TRACE
+==================
+
+Session: [category] - [timestamp]
+Language: [en/fr]
+Duration: [start] to [end]
+
+ACTIONS PERFORMED:
+------------------
+[HH:MM:SS] 📖 Read original content ([word count] words)
+[HH:MM:SS] 🔍 Identified areas for improvement
+[HH:MM:SS] ✏️ Fixed grammar/spelling issues: X corrections
+[HH:MM:SS] 🎨 Improved formatting and visual hierarchy
+[HH:MM:SS] 🔗 Enhanced transitions between sections
+[HH:MM:SS] ✨ Optimized headlines and engagement elements
+[HH:MM:SS] 📝 Generated polished final content
+
+IMPROVEMENTS MADE:
+------------------
+• Grammar/spelling fixes: X
+• Formatting enhancements: X
+• Structure improvements: X
+• Engagement optimizations: X
+
+QUALITY ASSESSMENT:
+-------------------
+• Readability: Improved/Maintained
+• Flow: Enhanced/Good
+• Engagement: Increased/Strong
+• Professional polish: Applied
+```
+
+### Trace File Location
+- Save to: `output/logs/agents/editor/editor_[category]_[timestamp].txt`
+- Document all editorial improvements and decisions
+- Simple text format for quality review and process tracking

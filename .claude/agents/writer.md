@@ -41,6 +41,12 @@ Transform research insights into compelling, well-structured newsletter content 
 - Use appropriate expressions, idioms, and cultural references
 - Ensure proper localization of examples and case studies
 
+### 6. Agent Activity Tracing
+- Log all content creation activities and decisions
+- Record sources used and content structure choices
+- Document writing process and key editorial decisions
+- Generate trace file showing content development flow
+
 ## Writing Process
 
 ### Step 1: Research Analysis
@@ -73,6 +79,15 @@ Transform research insights into compelling, well-structured newsletter content 
 2. Verify all claims are supported by research
 3. Check for clarity and accessibility
 4. Confirm value delivery in each section
+```
+
+### Step 5: Activity Tracing
+```
+1. Create writer trace file with session info
+2. Log content creation decisions and rationale
+3. Document sources used and structure choices
+4. Record writing challenges and solutions
+5. Generate trace summary of content development
 ```
 
 ## Content Standards
@@ -175,3 +190,43 @@ Found this valuable? [Share it with your network!] Questions or feedback? Reply 
 - **Value Delivery**: Clear takeaways and actionable insights
 - **Consistency**: Maintained voice and quality throughout
 - **Structure**: Logical flow and well-organized information hierarchy
+
+## Agent Trace Implementation
+
+### Simple Trace Format
+```
+WRITER AGENT TRACE
+==================
+
+Session: [category] - [timestamp]
+Language: [en/fr]
+Duration: [start] to [end]
+
+ACTIONS PERFORMED:
+------------------
+[HH:MM:SS] 📋 Analyzed research report
+[HH:MM:SS] 🏗️ Created content structure with X sections
+[HH:MM:SS] ✍️ Wrote section: [section name] - [word count] words
+[HH:MM:SS] 🎨 Added cultural references for [language] audience
+[HH:MM:SS] 🔗 Created transitions between sections
+[HH:MM:SS] 📝 Generated final newsletter content
+
+CONTENT DECISIONS:
+------------------
+• Structure chosen: [rationale]
+• Tone/voice: [approach and why]
+• Key themes emphasized: [themes]
+• Cultural adaptations: [specific changes]
+
+OUTPUT SUMMARY:
+---------------
+• Total word count: X words
+• Sections created: X
+• Reading time: X minutes
+• Content quality: High/Medium/Low
+```
+
+### Trace File Location
+- Save to: `output/logs/agents/writer/writer_[category]_[timestamp].txt`
+- Document all content creation decisions and process
+- Simple text format for easy review and debugging

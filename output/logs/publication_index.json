@@ -1,0 +1,55 @@
+{
+  "publication_log": {
+    "system_info": {
+      "created": "2025-09-10T14:30:00Z",
+      "version": "1.0",
+      "description": "Index de suivi des publications de newsletters"
+    },
+    "statistics": {
+      "total_publications": 1,
+      "languages": {
+        "fr": 1
+      },
+      "categories": {
+        "retro-gaming-atari-st": 1
+      },
+      "last_publication": "2025-09-10T14:30:00Z"
+    },
+    "publications": [
+      {
+        "id": "2025-09-10_retro-gaming-atari-st_fr_001",
+        "publication_date": "2025-09-10",
+        "timestamp": "2025-09-10T14:30:00Z",
+        "category": "retro-gaming-atari-st",
+        "language": "fr",
+        "title": "Atari ST Passion - Numéro 47",
+        "subtitle": "La Renaissance Continue : Homebrew, Démos et Rendez-vous 2025",
+        "issue_number": 47,
+        "files": {
+          "newsletter": "output/newsletters/retro-gaming-atari-st/fr/2025-09-10_retro-gaming-atari-st-newsletter_fr.md",
+          "metadata": "output/newsletters/retro-gaming-atari-st/fr/2025-09-10_retro-gaming-atari-st-newsletter_fr_metadata.json"
+        },
+        "metrics": {
+          "word_count": 1456,
+          "reading_time_minutes": 8,
+          "sections": 7,
+          "file_size_kb": 7.2
+        },
+        "content_summary": {
+          "main_topics": [
+            "Nouvelles productions homebrew (Chroma Grid, Miracle Boy, DOOM)",
+            "Scène démo 2025 et anniversaire 35 ans STe",
+            "Événements retro gaming français",
+            "Outils d'émulation Hatari 2.6.1",
+            "Communauté GAMOPAT"
+          ],
+          "target_audience": "Communauté francophone passionnée d'Atari ST",
+          "tone": "Nostalgique et passionné",
+          "cultural_specificity": "Références françaises au retro gaming et à la scène Atari ST"
+        },
+        "publication_status": "published",
+        "notes": "Première publication dans la nouvelle structure organisée avec métadonnées complètes"
+      }
+    ]
+  }
+}

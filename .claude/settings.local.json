@@ -16,7 +16,8 @@
       "WebFetch(domain:www.amigafrance.com)",
       "WebFetch(domain:www.amigaimpact.org)",
       "WebFetch(domain:forums.atariage.com)",
-      "WebFetch(domain:www.gamopat-forum.com)"
+      "WebFetch(domain:www.gamopat-forum.com)",
+      "Bash(tree:*)"
     ],
     "deny": [],
     "ask": []

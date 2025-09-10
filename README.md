@@ -14,7 +14,7 @@ This project implements a custom slash command `/newsletter` that orchestrates f
 - **Category-Specific Generation**: Creates targeted content for different topics
 - **Automated Workflow**: From research to publishing, fully automated pipeline
 - **Language-Aware Organization**: Proper file structure and metadata for bilingual content
-- **Website Access Logging**: Complete audit trail of all research sources with timestamps and status
+- **Agent Activity Tracing**: Complete audit trail of each sub-agent's activities with simple text logs
 
 ## Project Structure
 
@@ -31,18 +31,22 @@ newsletter/
 ├── references.txt               # Newsletter reference sources
 ├── output/                      # Generated newsletters directory
 │   ├── newsletters/             # Published newsletters by category/language
-│   └── logs/                   # System logs and research audit trails
-│       ├── research/           # Website access logs from research agent
+│   └── logs/                   # System logs and agent activity traces
+│       ├── agents/             # Individual agent trace files
+│       │   ├── researcher/     # Research activity traces
+│       │   ├── writer/         # Content creation traces  
+│       │   ├── editor/         # Editorial process traces
+│       │   └── publisher/      # Publication activity traces
 │       └── publication_*.json  # Publication tracking logs
 └── README.md                    # This file
 ```
 
 ## Sub-Agent Workflow
 
-1. **Researcher Agent**: Analyzes reference newsletters for patterns and insights + logs all website access
-2. **Writer Agent**: Creates original content based on research in target language
-3. **Editor Agent**: Polishes and formats the content with cultural context
-4. **Publisher Agent**: Saves and organizes the final output with language-specific structure
+1. **Researcher Agent**: Analyzes reference newsletters for patterns and insights + traces all research activities
+2. **Writer Agent**: Creates original content based on research in target language + traces content decisions  
+3. **Editor Agent**: Polishes and formats the content with cultural context + traces improvements made
+4. **Publisher Agent**: Saves and organizes the final output with language-specific structure + traces file operations
 
 ## Usage
 
@@ -126,35 +130,37 @@ Each newsletter includes:
 4. **Editing Phase**: Third agent polishes content with native-level language quality
 5. **Publishing Phase**: Fourth agent saves with language-specific organization
 
-## Research Logging
+## Agent Activity Tracing
 
-The system automatically logs all website access during research phases for transparency and audit purposes.
+The system automatically traces all activities performed by each sub-agent for transparency and debugging purposes.
 
-### Log Location
-Research logs are saved to: `output/logs/research/research_[category]_[timestamp]_website_log.txt`
+### Trace Files Location
+Each agent generates its own trace file:
+- **Researcher**: `output/logs/agents/researcher/researcher_[category]_[timestamp].txt`
+- **Writer**: `output/logs/agents/writer/writer_[category]_[timestamp].txt`
+- **Editor**: `output/logs/agents/editor/editor_[category]_[timestamp].txt`
+- **Publisher**: `output/logs/agents/publisher/publisher_[category]_[timestamp].txt`
 
-### Log Contents
-- **Structured text format** - Easy to read in any text editor
-- **Session information** - Category, language, duration, timestamps
-- **Website accesses** - Complete chronological list with status indicators
-- **Quality ratings** - Visual scores (High/Medium/Low) with detailed notes
-- **Session summary** - Statistics, quality breakdown, key findings
-- **Recommendations** - Actionable insights for future research
+### Trace Contents
+- **Simple text format** - Easy to read in any text editor
+- **Session information** - Agent type, category, language, duration
+- **Activity log** - Chronological list of actions performed with timestamps
+- **Decisions made** - Key choices and rationale for each agent
+- **Summary statistics** - Performance metrics and quality assessments
+- **Issues encountered** - Problems found and how they were resolved
 
-### Log Format Features
-- **Visual status indicators** - ✅ SUCCESS, ❌ FAILED, ⏱️ TIMEOUT
-- **Quality scoring** - Numerical ratings (1-10) with descriptive labels
-- **Detailed notes** - Context and value assessment for each source
-- **Chronological timeline** - Precise timestamps for each access
-- **Summary statistics** - Success rates, quality breakdown, recommendations
+### What Each Agent Traces
+- **Researcher**: Sources consulted, searches performed, key findings identified
+- **Writer**: Content structure decisions, sections written, cultural adaptations
+- **Editor**: Improvements made, formatting changes, quality enhancements
+- **Publisher**: File operations, metadata generation, publication structure
 
 ### Benefits
-- **Human-readable format** - No JSON parsing needed, open in any text editor
-- **Full transparency** of research methodology
-- **Audit trail** for source verification
-- **Quality tracking** of research sources over time
-- **Performance metrics** for research efficiency
-- **Easy debugging** - Quickly identify failed sources and issues
+- **Full transparency** of each agent's methodology and decisions
+- **Easy debugging** - Quickly identify where issues occurred in the pipeline
+- **Process optimization** - Understand workflow efficiency and bottlenecks
+- **Quality tracking** - Monitor agent performance over time
+- **Audit trail** - Complete record for verification and compliance
 
 ## Benefits
 

@@ -1,0 +1,135 @@
+{
+  "publication": {
+    "timestamp": "2025-09-10T14:30:00Z",
+    "date": "2025-09-10",
+    "time": "14:30:00",
+    "timezone": "UTC",
+    "formatted_date": "10 septembre 2025"
+  },
+  "content": {
+    "title": "Atari ST Passion - Numéro 47",
+    "subtitle": "La Renaissance Continue : Homebrew, Démos et Rendez-vous 2025",
+    "category": "retro-gaming-atari-st",
+    "language": "fr",
+    "language_name": "French",
+    "issue_number": 47,
+    "word_count": 1456,
+    "reading_time_minutes": 8,
+    "sections": 7,
+    "target_audience": "francophone",
+    "content_type": "newsletter",
+    "frequency": "monthly"
+  },
+  "topics": {
+    "primary_subjects": [
+      "homebrew gaming",
+      "scène démo",
+      "événements français",
+      "émulation Atari ST",
+      "communauté GAMOPAT"
+    ],
+    "featured_games": [
+      "Chroma Grid",
+      "Miracle Boy in Dragon Land",
+      "DOOM port"
+    ],
+    "featured_developers": [
+      "T.O.Y.S.",
+      "Samoteph",
+      "FrenkelS"
+    ],
+    "events": [
+      "Retro Gaming Play Meaux",
+      "Market Vintage La Rochelle",
+      "Game Story Versailles",
+      "Sommarhack 2024-2025",
+      "SillyVenture 2024 SE"
+    ],
+    "tools_mentioned": [
+      "Hatari 2.6.1",
+      "Steem SSE"
+    ]
+  },
+  "structure": {
+    "main_sections": [
+      {
+        "title": "Homebrew : Quand la Passion Transcende les Contraintes",
+        "content_type": "game_reviews",
+        "subsections": ["Chroma Grid", "Miracle Boy", "DOOM sur ST"]
+      },
+      {
+        "title": "Scène Démo : L'Art Digital en Effervescence", 
+        "content_type": "demo_scene",
+        "subsections": ["Performances Techniques", "35 Ans de STe", "Héritage Français"]
+      },
+      {
+        "title": "Événements 2025 : Retrouvailles et Découvertes",
+        "content_type": "events",
+        "subsections": ["Retro Gaming Play", "Rendez-vous", "Magie du Présentiel"]
+      },
+      {
+        "title": "Outils et Émulation : L'Innovation au Service de la Préservation",
+        "content_type": "tools_software",
+        "subsections": ["Hatari 2.6.1", "Steem SSE", "Équilibre"]
+      },
+      {
+        "title": "Portrait Communauté : GAMOPAT et l'Esprit Français",
+        "content_type": "community",
+        "subsections": ["Communauté Vivante"]
+      },
+      {
+        "title": "Nos Recommandations de la Semaine",
+        "content_type": "recommendations",
+        "subsections": ["Productions Incontournables", "Événements à Venir"]
+      },
+      {
+        "title": "On Continue l'Aventure Ensemble ?",
+        "content_type": "engagement",
+        "subsections": ["Partage", "Contributions", "Prochaine édition"]
+      }
+    ]
+  },
+  "cultural_context": {
+    "french_specificity": true,
+    "nostalgia_references": [
+      "ST Magazine",
+      "Gen4",
+      "MJC et clubs informatiques",
+      "Overlanders",
+      "TCB"
+    ],
+    "community_spirit": "entraide et partage",
+    "tone": "passionné et nostalgique",
+    "target_demographic": "passionnés français Atari ST"
+  },
+  "generation": {
+    "agent": "Newsletter Publisher",
+    "version": "2025.09",
+    "creation_timestamp": "2025-09-10T14:30:00Z",
+    "source_file": "atari-st-retro-gaming-newsletter.md",
+    "processing_notes": "Publication française spécialisée retro gaming Atari ST"
+  },
+  "files": {
+    "newsletter": "2025-09-10_retro-gaming-atari-st-newsletter_fr.md",
+    "metadata": "2025-09-10_retro-gaming-atari-st-newsletter_fr_metadata.json",
+    "directory": "output/newsletters/retro-gaming-atari-st/fr/",
+    "size_kb": 7.2
+  },
+  "analytics": {
+    "hashtags_suggested": [
+      "#AtariST",
+      "#RetroGaming", 
+      "#Homebrew",
+      "#DemoScene",
+      "#GAMOPAT",
+      "#AtariSTe",
+      "#RetroFrance"
+    ],
+    "sharing_platforms": [
+      "GAMOPAT forums",
+      "AtariAge France",
+      "Reddit r/retrogaming",
+      "Facebook groupes Atari ST"
+    ]
+  }
+}
